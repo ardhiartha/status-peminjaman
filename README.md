@@ -1,4 +1,4 @@
-# Tugas 1: Sistem Status Peminjaman Perpustakaan 📚
+# Sistem Status Peminjaman Perpustakaan 📚
 Proyek ini adalah implementasi sistem perpustakaan sederhana menggunakan **PHP** murni untuk menampilkan status peminjaman anggota perpustakaan. Antarmuka pengguna (UI) dibangun menggunakan **Bootstrap 5** dan **Bootstrap Icons** agar tampil rapi dan responsif.
 
 ## Deskripsi Tugas
